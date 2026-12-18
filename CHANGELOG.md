@@ -1,5 +1,36 @@
 # Changelog
 
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/glyph_motion/blob/main/CHANGELOG.md)
+[![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/glyph_motion/blob/main/CHANGELOG.ja.md)
+
+[![GitHub](https://img.shields.io/badge/GitHub-ohara--lab--su%2Fglyph_motion-181717?logo=github)](https://github.com/ohara-lab-su/glyph_motion/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Documentation-222222?logo=githubpages&logoColor=white)](https://ohara-lab-su.github.io/glyph_motion/en/)
+[![Ohara Lab](https://img.shields.io/badge/Ohara%20Lab-Home-4B5563?logo=homeassistant&logoColor=white)](https://ohara-lab-su.github.io/index.en.html)
+
+## v0.3.10 (2026-12-18)
+
+- Fixed the README language links and linked to setup instructions in each
+  language. The README, changelog and documentation index now link to GitHub,
+  the documentation and the lab website.
+- Updated the PyPI description and added links to documentation, source code
+  and the issue tracker.
+- The public API and dependencies are unchanged. Python 3.10 or later is required.
+
+## v0.3.9 (2026-10-25)
+
+- Published the README and documentation in English and Japanese and explained
+  how to use stroke data with other robots.
+
+## v0.3.8 (2026-10-20)
+
+- Added an English README and type hints for the COBOTTA handwriting router.
+
+## v0.3.7 (2026-10-19)
+
+- Changed the distribution name to `glyph-motion` and the logging dependency
+  to `xlogger-py`. Publishing a GitHub Release now triggers publication to PyPI.
+- Updated the server address and text in the handwriting client examples.
+
 ## v0.3.6, 2026-07-28, nakada
 
 - After setting up cobotta3/4.

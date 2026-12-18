@@ -1,5 +1,32 @@
 # Changelog
 
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/glyph_motion/blob/main/CHANGELOG.md)
+[![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/glyph_motion/blob/main/CHANGELOG.ja.md)
+
+[![GitHub](https://img.shields.io/badge/GitHub-ohara--lab--su%2Fglyph_motion-181717?logo=github)](https://github.com/ohara-lab-su/glyph_motion/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Documentation-222222?logo=githubpages&logoColor=white)](https://ohara-lab-su.github.io/glyph_motion/ja/)
+[![Ohara Lab](https://img.shields.io/badge/Ohara%20Lab-Home-4B5563?logo=homeassistant&logoColor=white)](https://ohara-lab-su.github.io/)
+
+## v0.3.10 (2026-12-18)
+
+- README の言語切替リンクを修正し、日英それぞれの導入手順へのリンクを追加しました。
+  README、変更履歴、ドキュメントの目次から GitHub、公開文書、研究室サイトを開けます。
+- PyPI の説明を更新し、文書、ソースコード、問題報告へのリンクを追加しました。
+- 公開 API と依存条件に変更はありません。Python 3.10 以上が必要です。
+
+## v0.3.9 (2026-10-25)
+
+- README と公開文書を日英で整備し、他機種で筆画データを利用する手順を追加しました。
+
+## v0.3.8 (2026-10-20)
+
+- 英語版 README と COBOTTA 書字ルーターの型定義を追加しました。
+
+## v0.3.7 (2026-10-19)
+
+- 配布名を `glyph-motion` に、ロガーの依存先を `xlogger-py` に変更し、
+  GitHub Release の公開時に PyPI へ配布するようにしました。
+- 書字クライアント例の接続先と書字内容を更新しました。
 
 ## v0.3.6, 2026-07-28, nakada
 
