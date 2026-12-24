@@ -230,3 +230,7 @@ write_text
 6. 実機で動かす前に、軌跡、座標変換、可動範囲、ペン退避量、緊急停止を検証する。
 
 `docs/` 以下の詳細マニュアルは、README とは独立して管理する。
+
+## 作者
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)

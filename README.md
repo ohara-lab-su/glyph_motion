@@ -231,3 +231,7 @@ The library's font geometry and layout components are **not COBOTTA-specific**. 
 6. Validate trajectories, coordinate transformations, workspace limits, pen clearance, and emergency stopping before operating hardware.
 
 The detailed manual under `docs/` is maintained separately from these README files.
+
+## Author
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
