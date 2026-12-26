@@ -1,6 +1,6 @@
 # インストールと前提
 
-添付実装で使用されている主要依存関係は次のとおりです。
+フォントの読み込み、輪郭の処理と描画には次のパッケージを使います。
 
 ```bash
 pip install numpy matplotlib fonttools scikit-image

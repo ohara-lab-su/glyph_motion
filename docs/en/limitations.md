@@ -22,4 +22,9 @@ COBOTTA writing causes the physical robot to move. Verify the coordinate axes, a
 
 ## Scope of Documentation
 
-This Pages documentation is based on the supplied implementations of font processing, KanjiVG, visualization, and the COBOTTA writer. Because the complete public APIs of `font_geometry` and `font_line_layout` were not included among the files supplied for this documentation, their full sets of internal fields are not covered in the API reference.
+Font processing, KanjiVG, visualization and COBOTTA writing use different
+representations of the same text. In `lib/font_geometry.py`, `FontPoint`,
+`FontOutlinePath` and `FontCenterlinePath` represent points, outlines and
+centerlines. In `font_line_layout.py`, `FontLineLayout` arranges the line
+and `PositionedCharacter` describes each character placement. The reference
+covers only a subset of the internal fields.

@@ -22,4 +22,7 @@ COBOTTA書字は実機を動作させます。座標軸、軸交換、符号、�
 
 ## 文書化範囲
 
-このPages一式は、今回提示されたフォント処理、KanjiVG、表示、COBOTTA writerの実装を根拠にしています。`font_geometry` と `font_line_layout` の完全な公開APIは今回の提示ファイルに含まれていないため、それらの内部フィールド全体はAPIリファレンス化していません。
+フォント処理、KanjiVG、描画、COBOTTAでの書字は、それぞれ異なる段階のデータを扱います。
+`lib/font_geometry.py` の `FontPoint`、`FontOutlinePath`、`FontCenterlinePath` は点、輪郭、中心線を表します。
+`font_line_layout.py` の `FontLineLayout` は行内の文字を配置し、各文字の配置を `PositionedCharacter` で表します。
+APIリファレンスでは内部フィールドの一部を省略しています。
