@@ -1,6 +1,6 @@
 # Installation and Prerequisites
 
-The main dependencies used by the supplied implementation are:
+Install the packages used for loading fonts, processing outlines and drawing the results.
 
 ```bash
 pip install numpy matplotlib fonttools scikit-image

@@ -20,6 +20,7 @@
 
 ## COBOTTA とデバイスサーバー
 
-添付された実装で確認できる COBOTTA 側の制御フロントは **`font_bcap_cobotta_writer.py`** の **`FontBcapCobottaWriter`** です。`connect()`、`set_params()`、`write()`、`disconnect()` などを実装しています。`write(text, start_height_mm=None, return_to_start=None, new_line=None)` は実機への書字処理であり、別ロボット向けに共通化された呼び出しではありません。
+COBOTTA 側の制御フロントは **`font_bcap_cobotta_writer.py`** の **`FontBcapCobottaWriter`** です。`connect()`、`set_params()`、`write()`、`disconnect()` などを実装しています。`write(text, start_height_mm=None, return_to_start=None, new_line=None)` は実機への書字処理であり、別ロボット向けに共通化された呼び出しではありません。
 
-デバイスサーバー側の公開メソッド名やクライアント API は、サーバー実装の実ファイルで別途確認してください。ここでは、未確認の `write_text()` や `preview_text()` をこのクラスの実装済み API として扱いません。
+FastAPI版の `server_fastapi/spec_writer.py` は、書字操作を `write` として公開し、引数を `WriteRequest` で受け取ります。
+`write_text()` と `preview_text()` は `FontBcapCobottaWriter` の公開メソッドに含まれません。

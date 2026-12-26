@@ -20,6 +20,8 @@ The character and stroke processing in `glyph_motion` is **not specific to COBOT
 
 ## COBOTTA and Device Servers
 
-In the supplied implementation, the COBOTTA control front end is **`font_bcap_cobotta_writer.py`**, which defines **`FontBcapCobottaWriter`**. Its implemented methods include `connect()`, `set_params()`, `write()`, and `disconnect()`. The `write(text, start_height_mm=None, return_to_start=None, new_line=None)` method executes handwriting on the robot; it is not a robot-independent API.
+The COBOTTA control front end is **`font_bcap_cobotta_writer.py`**, which defines **`FontBcapCobottaWriter`**. Its implemented methods include `connect()`, `set_params()`, `write()`, and `disconnect()`. The `write(text, start_height_mm=None, return_to_start=None, new_line=None)` method executes handwriting on the robot; it is not a robot-independent API.
 
-The device server's exported method names and client API must be verified separately against the actual server source. Unverified methods such as `write_text()` and `preview_text()` are not presented here as implemented methods of this class.
+The FastAPI specification in `server_fastapi/spec_writer.py` exposes `write`
+with a `WriteRequest` model. `FontBcapCobottaWriter` does not expose
+`write_text()` or `preview_text()`.
